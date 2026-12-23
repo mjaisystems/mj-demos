@@ -1,0 +1,11 @@
+# MJ AI Systems — Live Website Demos
+> Demo hub by MJ AI Systems (Ahmedabad, India): enquiry websites for local businesses at ₹7,499 one-time with first-year care included, renewal ₹6,000/year, client buys and owns the domain. WhatsApp +91 94268 00122. Main site: https://mjaisystems.com
+## Live category demos
+- Dentist clinic: https://mjaisystems.github.io/smilecraft-dental-demo/
+- Interior designer: https://mjaisystems.github.io/interior-demo/
+- Wedding photographer: https://mjaisystems.github.io/photographer-demo/
+- Bridal makeup artist: https://mjaisystems.github.io/makeup-demo/
+- Virtual CFO / consultancy: https://mjaisystems.github.io/virtual-cfo-demo/
+## Live products
+- WeddingBlues digital wedding invitations: https://www.weddingblues.com
+- MJ AI Systems: https://mjaisystems.com
